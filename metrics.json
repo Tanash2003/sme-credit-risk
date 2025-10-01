@@ -1,0 +1,87 @@
+{
+  "target_column_used": "Binary Rating",
+  "logistic": {
+    "accuracy": 0.9301729660474055,
+    "roc_auc": 0.9623436990322931,
+    "report": {
+      "0": {
+        "precision": 0.921875,
+        "recall": 0.8724584103512015,
+        "f1-score": 0.8964862298195632,
+        "support": 541.0
+      },
+      "1": {
+        "precision": 0.9342230695900858,
+        "recall": 0.9607843137254902,
+        "f1-score": 0.9473175447075882,
+        "support": 1020.0
+      },
+      "accuracy": 0.9301729660474055,
+      "macro avg": {
+        "precision": 0.928049034795043,
+        "recall": 0.9166213620383459,
+        "f1-score": 0.9219018872635757,
+        "support": 1561.0
+      },
+      "weighted avg": {
+        "precision": 0.9299435656514335,
+        "recall": 0.9301729660474055,
+        "f1-score": 0.9297007981640766,
+        "support": 1561.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        472,
+        69
+      ],
+      [
+        40,
+        980
+      ]
+    ]
+  },
+  "random_forest": {
+    "accuracy": 0.9071108263933376,
+    "roc_auc": 0.9612011163060418,
+    "report": {
+      "0": {
+        "precision": 0.8367346938775511,
+        "recall": 0.9094269870609981,
+        "f1-score": 0.8715677590788308,
+        "support": 541.0
+      },
+      "1": {
+        "precision": 0.9496402877697842,
+        "recall": 0.9058823529411765,
+        "f1-score": 0.9272453587556447,
+        "support": 1020.0
+      },
+      "accuracy": 0.9071108263933376,
+      "macro avg": {
+        "precision": 0.8931874908236677,
+        "recall": 0.9076546700010872,
+        "f1-score": 0.8994065589172378,
+        "support": 1561.0
+      },
+      "weighted avg": {
+        "precision": 0.9105102901428154,
+        "recall": 0.9071108263933376,
+        "f1-score": 0.9079490221604132,
+        "support": 1561.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        492,
+        49
+      ],
+      [
+        96,
+        924
+      ]
+    ]
+  },
+  "calibrated_threshold_for_bad_rate": 0.05,
+  "threshold_value": 0.9296105499310685
+}
